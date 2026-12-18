@@ -58,7 +58,7 @@ def preprocess_video(
                 0
             )
 
-            # Save processed frame
+         
             output_path = os.path.join(
                 output_folder,
                 f"frame_{frame_number:06d}.jpg"
